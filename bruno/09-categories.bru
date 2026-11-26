@@ -1,0 +1,24 @@
+meta {
+  name: List categories
+  type: http
+  seq: 9
+}
+
+get {
+  url: {{baseUrl}}/categories
+  body: none
+  auth: none
+}
+
+headers {
+  Accept: application/json
+}
+
+tests {
+  test("status is 200", function() {
+    expect(res.getStatus()).to.equal(200);
+  });
+  test("has data", function() {
+    expect(res.getBody()).to.have.property('data');
+  });
+}

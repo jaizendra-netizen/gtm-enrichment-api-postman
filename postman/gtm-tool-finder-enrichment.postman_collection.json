@@ -1,0 +1,419 @@
+{
+  "info": {
+    "name": "GTM Tool Finder API: enrichment and verification",
+    "description": "Enrichment and verification APIs from the OneGTMLab tool directory: https://www.onegtmlab.dev/tool-directory/enrichment",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "https://gtm-tool-finder-api.jaizendra.workers.dev"
+    }
+  ],
+  "item": [
+    {
+      "name": "List enrichment APIs",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('status is 200', () => pm.response.to.have.status(200));",
+              "const body = pm.response.json();",
+              "pm.test('total is 9 or more', () => pm.expect(body.total).to.be.at.least(9));",
+              "pm.test('has data', () => pm.expect(body).to.have.property('data'));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/tools?kind=tool&category=enrichment&limit=50",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "tools"
+          ],
+          "query": [
+            {
+              "key": "kind",
+              "value": "tool"
+            },
+            {
+              "key": "category",
+              "value": "enrichment"
+            },
+            {
+              "key": "limit",
+              "value": "50"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "List email verification APIs",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('status is 200', () => pm.response.to.have.status(200));",
+              "const body = pm.response.json();",
+              "pm.test('total is 4 or more', () => pm.expect(body.total).to.be.at.least(4));",
+              "pm.test('has data', () => pm.expect(body).to.have.property('data'));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/tools?kind=tool&category=verification&limit=50",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "tools"
+          ],
+          "query": [
+            {
+              "key": "kind",
+              "value": "tool"
+            },
+            {
+              "key": "category",
+              "value": "verification"
+            },
+            {
+              "key": "limit",
+              "value": "50"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Search \"enrichment\"",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('status is 200', () => pm.response.to.have.status(200));",
+              "const body = pm.response.json();",
+              "pm.test('has data', () => pm.expect(body).to.have.property('data'));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/tools?q=enrichment&limit=20",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "tools"
+          ],
+          "query": [
+            {
+              "key": "q",
+              "value": "enrichment"
+            },
+            {
+              "key": "limit",
+              "value": "20"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "One tool: Hunter",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('status is 200', () => pm.response.to.have.status(200));",
+              "const body = pm.response.json();",
+              "pm.test('id is hunter', () => pm.expect(body.id).to.eql('hunter'));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/tools/hunter",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "tools",
+            "hunter"
+          ],
+          "query": []
+        }
+      }
+    },
+    {
+      "name": "One tool: People Data Labs",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('status is 200', () => pm.response.to.have.status(200));",
+              "const body = pm.response.json();",
+              "pm.test('id is people-data-labs', () => pm.expect(body.id).to.eql('people-data-labs'));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/tools/people-data-labs",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "tools",
+            "people-data-labs"
+          ],
+          "query": []
+        }
+      }
+    },
+    {
+      "name": "Comparisons that mention Hunter",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('status is 200', () => pm.response.to.have.status(200));",
+              "const body = pm.response.json();",
+              "pm.test('has data', () => pm.expect(body).to.have.property('data'));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/tools?kind=comparison&q=hunter&limit=20",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "tools"
+          ],
+          "query": [
+            {
+              "key": "kind",
+              "value": "comparison"
+            },
+            {
+              "key": "q",
+              "value": "hunter"
+            },
+            {
+              "key": "limit",
+              "value": "20"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Glossary: data enrichment",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('status is 200', () => pm.response.to.have.status(200));",
+              "const body = pm.response.json();",
+              "pm.test('id is data-enrichment', () => pm.expect(body.id).to.eql('data-enrichment'));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/tools/data-enrichment",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "tools",
+            "data-enrichment"
+          ],
+          "query": []
+        }
+      }
+    },
+    {
+      "name": "Glossary: email verification",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('status is 200', () => pm.response.to.have.status(200));",
+              "const body = pm.response.json();",
+              "pm.test('id is email-verification', () => pm.expect(body.id).to.eql('email-verification'));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/tools/email-verification",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "tools",
+            "email-verification"
+          ],
+          "query": []
+        }
+      }
+    },
+    {
+      "name": "List categories",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('status is 200', () => pm.response.to.have.status(200));",
+              "const body = pm.response.json();",
+              "pm.test('has data', () => pm.expect(body).to.have.property('data'));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/categories",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "categories"
+          ],
+          "query": []
+        }
+      }
+    },
+    {
+      "name": "OpenAPI spec",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('status is 200', () => pm.response.to.have.status(200));",
+              "const body = pm.response.json();",
+              "pm.test('has openapi', () => pm.expect(body).to.have.property('openapi'));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/openapi.json",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "openapi.json"
+          ],
+          "query": []
+        }
+      }
+    }
+  ]
+}

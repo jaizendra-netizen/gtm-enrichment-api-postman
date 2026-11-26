@@ -1,0 +1,24 @@
+meta {
+  name: Glossary: email verification
+  type: http
+  seq: 8
+}
+
+get {
+  url: {{baseUrl}}/tools/email-verification
+  body: none
+  auth: none
+}
+
+headers {
+  Accept: application/json
+}
+
+tests {
+  test("status is 200", function() {
+    expect(res.getStatus()).to.equal(200);
+  });
+  test("id is email-verification", function() {
+    expect(res.getBody().id).to.eql('email-verification');
+  });
+}

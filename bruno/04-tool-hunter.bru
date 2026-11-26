@@ -1,0 +1,24 @@
+meta {
+  name: One tool: Hunter
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{baseUrl}}/tools/hunter
+  body: none
+  auth: none
+}
+
+headers {
+  Accept: application/json
+}
+
+tests {
+  test("status is 200", function() {
+    expect(res.getStatus()).to.equal(200);
+  });
+  test("id is hunter", function() {
+    expect(res.getBody().id).to.eql('hunter');
+  });
+}

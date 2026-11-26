@@ -1,0 +1,24 @@
+meta {
+  name: One tool: People Data Labs
+  type: http
+  seq: 5
+}
+
+get {
+  url: {{baseUrl}}/tools/people-data-labs
+  body: none
+  auth: none
+}
+
+headers {
+  Accept: application/json
+}
+
+tests {
+  test("status is 200", function() {
+    expect(res.getStatus()).to.equal(200);
+  });
+  test("id is people-data-labs", function() {
+    expect(res.getBody().id).to.eql('people-data-labs');
+  });
+}

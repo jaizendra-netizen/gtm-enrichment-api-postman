@@ -1,0 +1,9 @@
+{
+  "name": "gtm-enrichment-api-postman",
+  "version": "0.1.0",
+  "description": "Postman, Bruno and Insomnia collections for the free GTM Tool Finder API, with enrichment and email verification requests",
+  "license": "MIT",
+  "scripts": { "build": "node scripts/build.js", "test": "node --test test/", "test:live": "LIVE=1 node --test test/" },
+  "homepage": "https://www.onegtmlab.dev/tool-directory/enrichment",
+  "engines": { "node": ">=18" }
+}

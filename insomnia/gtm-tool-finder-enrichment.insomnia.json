@@ -1,0 +1,221 @@
+{
+  "_type": "export",
+  "__export_format": 4,
+  "__export_source": "gtm-enrichment-api-postman",
+  "resources": [
+    {
+      "_id": "__WORKSPACE_ID__",
+      "_type": "workspace",
+      "name": "GTM Tool Finder API: enrichment and verification",
+      "description": "Enrichment and verification APIs from the OneGTMLab tool directory: https://www.onegtmlab.dev/tool-directory/enrichment",
+      "scope": "collection"
+    },
+    {
+      "_id": "env_base",
+      "_type": "environment",
+      "parentId": "__WORKSPACE_ID__",
+      "name": "Base Environment",
+      "data": {
+        "baseUrl": "https://gtm-tool-finder-api.jaizendra.workers.dev"
+      }
+    },
+    {
+      "_id": "req_enrichment_tools",
+      "_type": "request",
+      "parentId": "__WORKSPACE_ID__",
+      "name": "List enrichment APIs",
+      "method": "GET",
+      "url": "{{ _.baseUrl }}/tools",
+      "parameters": [
+        {
+          "name": "kind",
+          "value": "tool"
+        },
+        {
+          "name": "category",
+          "value": "enrichment"
+        },
+        {
+          "name": "limit",
+          "value": "50"
+        }
+      ],
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ]
+    },
+    {
+      "_id": "req_verification_tools",
+      "_type": "request",
+      "parentId": "__WORKSPACE_ID__",
+      "name": "List email verification APIs",
+      "method": "GET",
+      "url": "{{ _.baseUrl }}/tools",
+      "parameters": [
+        {
+          "name": "kind",
+          "value": "tool"
+        },
+        {
+          "name": "category",
+          "value": "verification"
+        },
+        {
+          "name": "limit",
+          "value": "50"
+        }
+      ],
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ]
+    },
+    {
+      "_id": "req_search_enrichment",
+      "_type": "request",
+      "parentId": "__WORKSPACE_ID__",
+      "name": "Search \"enrichment\"",
+      "method": "GET",
+      "url": "{{ _.baseUrl }}/tools",
+      "parameters": [
+        {
+          "name": "q",
+          "value": "enrichment"
+        },
+        {
+          "name": "limit",
+          "value": "20"
+        }
+      ],
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ]
+    },
+    {
+      "_id": "req_tool_hunter",
+      "_type": "request",
+      "parentId": "__WORKSPACE_ID__",
+      "name": "One tool: Hunter",
+      "method": "GET",
+      "url": "{{ _.baseUrl }}/tools/hunter",
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ]
+    },
+    {
+      "_id": "req_tool_people_data_labs",
+      "_type": "request",
+      "parentId": "__WORKSPACE_ID__",
+      "name": "One tool: People Data Labs",
+      "method": "GET",
+      "url": "{{ _.baseUrl }}/tools/people-data-labs",
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ]
+    },
+    {
+      "_id": "req_comparisons_hunter",
+      "_type": "request",
+      "parentId": "__WORKSPACE_ID__",
+      "name": "Comparisons that mention Hunter",
+      "method": "GET",
+      "url": "{{ _.baseUrl }}/tools",
+      "parameters": [
+        {
+          "name": "kind",
+          "value": "comparison"
+        },
+        {
+          "name": "q",
+          "value": "hunter"
+        },
+        {
+          "name": "limit",
+          "value": "20"
+        }
+      ],
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ]
+    },
+    {
+      "_id": "req_glossary_data_enrichment",
+      "_type": "request",
+      "parentId": "__WORKSPACE_ID__",
+      "name": "Glossary: data enrichment",
+      "method": "GET",
+      "url": "{{ _.baseUrl }}/tools/data-enrichment",
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ]
+    },
+    {
+      "_id": "req_glossary_email_verification",
+      "_type": "request",
+      "parentId": "__WORKSPACE_ID__",
+      "name": "Glossary: email verification",
+      "method": "GET",
+      "url": "{{ _.baseUrl }}/tools/email-verification",
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ]
+    },
+    {
+      "_id": "req_categories",
+      "_type": "request",
+      "parentId": "__WORKSPACE_ID__",
+      "name": "List categories",
+      "method": "GET",
+      "url": "{{ _.baseUrl }}/categories",
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ]
+    },
+    {
+      "_id": "req_openapi",
+      "_type": "request",
+      "parentId": "__WORKSPACE_ID__",
+      "name": "OpenAPI spec",
+      "method": "GET",
+      "url": "{{ _.baseUrl }}/openapi.json",
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Accept",
+          "value": "application/json"
+        }
+      ]
+    }
+  ]
+}

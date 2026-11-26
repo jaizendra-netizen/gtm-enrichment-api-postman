@@ -1,0 +1,30 @@
+meta {
+  name: Comparisons that mention Hunter
+  type: http
+  seq: 6
+}
+
+get {
+  url: {{baseUrl}}/tools
+  body: none
+  auth: none
+}
+
+params:query {
+  kind: comparison
+  q: hunter
+  limit: 20
+}
+
+headers {
+  Accept: application/json
+}
+
+tests {
+  test("status is 200", function() {
+    expect(res.getStatus()).to.equal(200);
+  });
+  test("has data", function() {
+    expect(res.getBody()).to.have.property('data');
+  });
+}

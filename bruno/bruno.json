@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "GTM Tool Finder API: enrichment and verification",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}

@@ -1,0 +1,33 @@
+meta {
+  name: List enrichment APIs
+  type: http
+  seq: 1
+}
+
+get {
+  url: {{baseUrl}}/tools
+  body: none
+  auth: none
+}
+
+params:query {
+  kind: tool
+  category: enrichment
+  limit: 50
+}
+
+headers {
+  Accept: application/json
+}
+
+tests {
+  test("status is 200", function() {
+    expect(res.getStatus()).to.equal(200);
+  });
+  test("total is 9 or more", function() {
+    expect(res.getBody().total).to.be.at.least(9);
+  });
+  test("has data", function() {
+    expect(res.getBody()).to.have.property('data');
+  });
+}

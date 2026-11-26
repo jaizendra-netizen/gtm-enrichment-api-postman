@@ -1,0 +1,24 @@
+meta {
+  name: Glossary: data enrichment
+  type: http
+  seq: 7
+}
+
+get {
+  url: {{baseUrl}}/tools/data-enrichment
+  body: none
+  auth: none
+}
+
+headers {
+  Accept: application/json
+}
+
+tests {
+  test("status is 200", function() {
+    expect(res.getStatus()).to.equal(200);
+  });
+  test("id is data-enrichment", function() {
+    expect(res.getBody().id).to.eql('data-enrichment');
+  });
+}

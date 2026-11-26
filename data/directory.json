@@ -1,0 +1,256 @@
+{
+ "snapshot": "2026-11-27",
+ "source": "https://gtm-tool-finder-api.jaizendra.workers.dev",
+ "category_page": "https://www.onegtmlab.dev/tool-directory/enrichment",
+ "tools": [
+  {
+   "id": "bettercontact",
+   "name": "BetterContact",
+   "category": "enrichment",
+   "url": "https://www.onegtmlab.dev/tool-directory/enrichment/bettercontact",
+   "description": "BetterContact API: Waterfall aggregator that cascades 20+ data providers (RocketReach, Apollo, ContactOut, Datagma, PDL, Enrich.so, Prospeo, Hunter and"
+  },
+  {
+   "id": "builtwith",
+   "name": "BuiltWith",
+   "category": "enrichment",
+   "url": "https://www.onegtmlab.dev/tool-directory/enrichment/builtwith",
+   "description": "BuiltWith API: Website technology-detection database and API: what a domain runs (127,960 tracked technologies) with history and spend estimates, plus"
+  },
+  {
+   "id": "clearbit-hubspot",
+   "name": "Clearbit",
+   "category": "enrichment",
+   "url": "https://www.onegtmlab.dev/tool-directory/enrichment/clearbit-hubspot",
+   "description": "Clearbit API: Legacy B2B enrichment and IP-reveal API acquired by HubSpot (Dec 2023); closed to new buyers, free tools and Logo API shut down, replaced"
+  },
+  {
+   "id": "findymail",
+   "name": "Findymail",
+   "category": "enrichment",
+   "url": "https://www.onegtmlab.dev/tool-directory/enrichment/findymail",
+   "description": "Findymail API: Real-time verified B2B email finder (with catch-all verification and a <5% bounce refund guarantee), plus verifier, phone finder, reverse"
+  },
+  {
+   "id": "forager",
+   "name": "Forager",
+   "category": "enrichment",
+   "url": "https://www.onegtmlab.dev/tool-directory/enrichment/forager",
+   "description": "Forager API: B2B people, company and job data API (person/role search, work email, personal email, mobile phone, reverse lookups, company search, web"
+  },
+  {
+   "id": "fullenrich",
+   "name": "FullEnrich",
+   "category": "enrichment",
+   "url": "https://www.onegtmlab.dev/tool-directory/enrichment/fullenrich",
+   "description": "FullEnrich API: Waterfall contact enrichment across 20+ (pricing page: 25+) providers with triple email verification and phone line/ownership checks"
+  },
+  {
+   "id": "hunter",
+   "name": "Hunter",
+   "category": "enrichment",
+   "url": "https://www.onegtmlab.dev/tool-directory/enrichment/hunter",
+   "description": "Hunter API: Open-web email finder, domain search and verifier with free company Discover, person/company enrichment, built-in cold-email sequences, a"
+  },
+  {
+   "id": "leadmagic",
+   "name": "LeadMagic",
+   "category": "enrichment",
+   "url": "https://www.onegtmlab.dev/tool-directory/enrichment/leadmagic",
+   "description": "LeadMagic API: Pay-per-valid-result B2B enrichment API: work email finder, catch-all-resolving validation, mobiles, company/job/ads data and"
+  },
+  {
+   "id": "people-data-labs",
+   "name": "People Data Labs",
+   "category": "enrichment",
+   "url": "https://www.onegtmlab.dev/tool-directory/enrichment/people-data-labs",
+   "description": "People Data Labs API: Developer-first person, company, IP and job-posting data API with Elasticsearch/SQL search, 100-record bulk enrichment and"
+  }
+ ],
+ "comparisons": [
+  {
+   "id": "ai-ark-vs-findymail",
+   "name": "AI Ark vs Findymail",
+   "url": "https://www.onegtmlab.dev/tool-directory/compare/ai-ark-vs-findymail",
+   "description": "AI Ark vs Findymail: cost per found email, what a miss costs, inputs, verification, rollover, concurrency, MCP and compliance. Verified 25 Oct 2026.",
+   "tools": [
+    "findymail"
+   ]
+  },
+  {
+   "id": "ai-ark-vs-people-data-labs",
+   "name": "AI Ark vs People Data Labs",
+   "url": "https://www.onegtmlab.dev/tool-directory/compare/ai-ark-vs-people-data-labs",
+   "description": "AI Ark vs People Data Labs: entry price, cost per email, search, free plans, rate limits, bulk size, MCP, compliance and data terms. Verified 25 Oct 2026.",
+   "tools": [
+    "people-data-labs"
+   ]
+  },
+  {
+   "id": "apollo-vs-hunter",
+   "name": "Apollo vs Hunter",
+   "url": "https://www.onegtmlab.dev/tool-directory/compare/apollo-vs-hunter",
+   "description": "Apollo vs Hunter for finding work emails: plan prices, credit costs, phone data, rate limits, MCP servers and API access by plan. Verified 25 Oct 2026.",
+   "tools": [
+    "hunter"
+   ]
+  },
+  {
+   "id": "apollo-vs-leadmagic",
+   "name": "Apollo vs LeadMagic",
+   "url": "https://www.onegtmlab.dev/tool-directory/compare/apollo-vs-leadmagic",
+   "description": "Apollo vs LeadMagic for enrichment: seat vs credit pricing, cost per work email, free plan, rate limits, bulk jobs, MCP and data terms. Verified Oct 2026.",
+   "tools": [
+    "leadmagic"
+   ]
+  },
+  {
+   "id": "apollo-vs-people-data-labs",
+   "name": "Apollo vs People Data Labs",
+   "url": "https://www.onegtmlab.dev/tool-directory/compare/apollo-vs-people-data-labs",
+   "description": "Apollo vs People Data Labs: seat-based sales platform vs credit-based data API. Unit costs, free plans, bulk limits, search and MCP. Verified 25 Oct 2026.",
+   "tools": [
+    "people-data-labs"
+   ]
+  },
+  {
+   "id": "bettercontact-vs-fullenrich",
+   "name": "BetterContact vs FullEnrich",
+   "url": "https://www.onegtmlab.dev/tool-directory/compare/bettercontact-vs-fullenrich",
+   "description": "BetterContact vs FullEnrich: two waterfall enrichment tools for emails and mobiles. Credit prices, free credits, rollover, API limits, webhooks and MCP.",
+   "tools": [
+    "bettercontact",
+    "fullenrich"
+   ]
+  },
+  {
+   "id": "builtwith-vs-theirstack",
+   "name": "BuiltWith vs TheirStack",
+   "url": "https://www.onegtmlab.dev/tool-directory/compare/builtwith-vs-theirstack",
+   "description": "BuiltWith vs TheirStack: website-detected vs job-post technographics. Pricing, credits, free tiers, rate limits, webhooks and MCP. Verified 25 Oct 2026.",
+   "tools": [
+    "builtwith"
+   ]
+  },
+  {
+   "id": "clay-vs-fullenrich",
+   "name": "Clay vs FullEnrich",
+   "url": "https://www.onegtmlab.dev/tool-directory/compare/clay-vs-fullenrich",
+   "description": "Clay vs FullEnrich: GTM data platform vs waterfall enrichment API. Entry prices, cost per email and mobile, trials, API limits, MCP. Verified 25 Oct 2026.",
+   "tools": [
+    "fullenrich"
+   ]
+  },
+  {
+   "id": "clay-vs-people-data-labs",
+   "name": "Clay vs People Data Labs",
+   "url": "https://www.onegtmlab.dev/tool-directory/compare/clay-vs-people-data-labs",
+   "description": "Clay vs People Data Labs: a multi-provider enrichment table vs a developer data API. Unit costs, free plans, bulk, rate limits, MCP. Verified 25 Oct 2026.",
+   "tools": [
+    "people-data-labs"
+   ]
+  },
+  {
+   "id": "clearbit-vs-people-data-labs",
+   "name": "Clearbit vs People Data Labs",
+   "url": "https://www.onegtmlab.dev/tool-directory/compare/clearbit-vs-people-data-labs",
+   "description": "Clearbit vs People Data Labs: Clearbit now lives inside HubSpot with no new API signups; PDL sells a self-serve data API. Prices, credits, limits, data.",
+   "tools": [
+    "people-data-labs"
+   ]
+  },
+  {
+   "id": "explorium-vs-people-data-labs",
+   "name": "Explorium vs People Data Labs",
+   "url": "https://www.onegtmlab.dev/tool-directory/compare/explorium-vs-people-data-labs",
+   "description": "Explorium vs People Data Labs: credit packs vs monthly plans, cost per record, contact data, free tiers, rate limits, bulk jobs and MCP. Oct 2026.",
+   "tools": [
+    "people-data-labs"
+   ]
+  },
+  {
+   "id": "findymail-vs-fullenrich",
+   "name": "Findymail vs FullEnrich",
+   "url": "https://www.onegtmlab.dev/tool-directory/compare/findymail-vs-fullenrich",
+   "description": "Findymail vs FullEnrich: one verified finder vs a 25+ source waterfall. Cost per email and mobile, plans, rate limits, async API, MCP. Verified 25 Oct.",
+   "tools": [
+    "findymail",
+    "fullenrich"
+   ]
+  },
+  {
+   "id": "findymail-vs-hunter",
+   "name": "Findymail vs Hunter",
+   "url": "https://www.onegtmlab.dev/tool-directory/compare/findymail-vs-hunter",
+   "description": "Findymail vs Hunter: finder and verifier pricing, cost per email, free plans, rate limits, phones, bounce guarantee and MCP servers. Verified Oct 2026.",
+   "tools": [
+    "findymail",
+    "hunter"
+   ]
+  },
+  {
+   "id": "findymail-vs-leadmagic",
+   "name": "Findymail vs LeadMagic",
+   "url": "https://www.onegtmlab.dev/tool-directory/compare/findymail-vs-leadmagic",
+   "description": "Findymail vs LeadMagic: usage or credit plans vs credit plans. Cost per email, validation pricing, mobiles, bulk jobs and MCP. Verified 25 Oct 2026.",
+   "tools": [
+    "findymail",
+    "leadmagic"
+   ]
+  },
+  {
+   "id": "findymail-vs-prospeo",
+   "name": "Findymail vs Prospeo",
+   "url": "https://www.onegtmlab.dev/tool-directory/compare/findymail-vs-prospeo",
+   "description": "Findymail vs Prospeo: cost per email found, mobiles, free plans, API by plan, rate limits, bulk, webhooks, MCP and data terms. Verified 25 Oct 2026.",
+   "tools": [
+    "findymail"
+   ]
+  },
+  {
+   "id": "findymail-vs-smartlead",
+   "name": "Findymail vs Smartlead",
+   "url": "https://www.onegtmlab.dev/tool-directory/compare/findymail-vs-smartlead",
+   "description": "Findymail vs Smartlead: one finds and verifies work emails, one sends cold email. Pricing, API, webhooks, MCP and how they fit. Verified 25 Oct 2026.",
+   "tools": [
+    "findymail"
+   ]
+  },
+  {
+   "id": "forager-vs-prospeo",
+   "name": "Forager vs Prospeo",
+   "url": "https://www.onegtmlab.dev/tool-directory/compare/forager-vs-prospeo",
+   "description": "Forager vs Prospeo for contact data: cost per email and mobile, API by plan, bulk, search, data feeds, MCP and license terms. Verified 25 Oct 2026.",
+   "tools": [
+    "forager"
+   ]
+  },
+  {
+   "id": "hunter-vs-prospeo",
+   "name": "Hunter vs Prospeo",
+   "url": "https://www.onegtmlab.dev/tool-directory/compare/hunter-vs-prospeo",
+   "description": "Hunter vs Prospeo: cost per email, verification, search, mobiles, free plans, rate limits, bulk and MCP for email finding by API. Verified 25 Oct 2026.",
+   "tools": [
+    "hunter"
+   ]
+  },
+  {
+   "id": "leadmagic-vs-prospeo",
+   "name": "LeadMagic vs Prospeo",
+   "url": "https://www.onegtmlab.dev/tool-directory/compare/leadmagic-vs-prospeo",
+   "description": "LeadMagic vs Prospeo: cost per email, mobile and validation, search, bulk jobs, rate limits, free plans, MCP and compliance. Verified 25 Oct 2026.",
+   "tools": [
+    "leadmagic"
+   ]
+  },
+  {
+   "id": "leadmagic-vs-zerobounce",
+   "name": "LeadMagic vs ZeroBounce",
+   "url": "https://www.onegtmlab.dev/tool-directory/compare/leadmagic-vs-zerobounce",
+   "description": "LeadMagic vs ZeroBounce for email validation: cost per check, unknown results, free plans, rate limits, bulk, MCP and compliance. Verified 25 Oct 2026.",
+   "tools": [
+    "leadmagic"
+   ]
+  }
+ ]
+}

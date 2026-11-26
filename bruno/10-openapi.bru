@@ -1,0 +1,24 @@
+meta {
+  name: OpenAPI spec
+  type: http
+  seq: 10
+}
+
+get {
+  url: {{baseUrl}}/openapi.json
+  body: none
+  auth: none
+}
+
+headers {
+  Accept: application/json
+}
+
+tests {
+  test("status is 200", function() {
+    expect(res.getStatus()).to.equal(200);
+  });
+  test("has openapi", function() {
+    expect(res.getBody()).to.have.property('openapi');
+  });
+}
