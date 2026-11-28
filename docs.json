@@ -1,0 +1,10 @@
+{
+  "name": "gtm-enrichment-api-postman",
+  "description": "Postman, Bruno and Insomnia collections for the free GTM Tool Finder API, set up for data enrichment and email verification research.",
+  "sidebar": [
+    {
+      "title": "Overview",
+      "href": "/"
+    }
+  ]
+}

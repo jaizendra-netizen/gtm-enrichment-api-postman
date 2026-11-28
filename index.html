@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>gtm-enrichment-api-postman | OneGTMLab</title>
+<meta name="description" content="Postman, Bruno and Insomnia collections for the free GTM Tool Finder API, set up for data enrichment and email verification research.">
+<style>body{font:16px/1.6 system-ui,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem;color:#1b1f23}pre{background:#f6f8fa;padding:1rem;overflow:auto}code{background:#f6f8fa;padding:.1em .3em}table{border-collapse:collapse}td,th{border:1px solid #d0d7de;padding:.3rem .6rem}</style>
+</head><body>
+<main>
+<h1 dir="auto">gtm-enrichment-api-postman</h1>
+<p dir="auto">Ready-to-import <strong>Postman, Bruno and Insomnia</strong> collections for the free, key-less<br>
+<a href="https://gtm-tool-finder-api.jaizendra.workers.dev">GTM Tool Finder API</a>, set up for contact and company<br>
+<strong>enrichment and email verification</strong> research: list the enrichment and verification APIs reviewed in the OneGTMLab directory, look up one tool,<br>
+find the comparison pages that mention it, and pull the glossary entries for the terms. The tools are explained at<br>
+<a href="https://www.onegtmlab.dev/tool-directory/enrichment">onegtmlab.dev/tool-directory/enrichment</a>.</p>
+<markdown-accessiblity-table><table role="table">
+<thead>
+<tr>
+<th>Client</th>
+<th>File</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Postman (v2.1, with test scripts)</td>
+<td><code class="notranslate">postman/gtm-tool-finder-enrichment.postman_collection.json</code></td>
+</tr>
+<tr>
+<td>Bruno (open the <code class="notranslate">bruno/</code> folder as a collection)</td>
+<td><code class="notranslate">bruno/*.bru</code></td>
+</tr>
+<tr>
+<td>Insomnia (v4 export)</td>
+<td><code class="notranslate">insomnia/gtm-tool-finder-enrichment.insomnia.json</code></td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto">No API key, no sign-in: the API is read-only and CORS is open. The only variable is <code class="notranslate">baseUrl</code>.</p>
+<h2 dir="auto">The 10 requests</h2>
+<markdown-accessiblity-table><table role="table">
+<thead>
+<tr>
+<th>Request</th>
+<th>Call</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>List enrichment APIs</td>
+<td><code class="notranslate">GET /tools?kind=tool&amp;category=enrichment&amp;limit=50</code></td>
+</tr>
+<tr>
+<td>List email verification APIs</td>
+<td><code class="notranslate">GET /tools?kind=tool&amp;category=verification&amp;limit=50</code></td>
+</tr>
+<tr>
+<td>Search "enrichment"</td>
+<td><code class="notranslate">GET /tools?q=enrichment&amp;limit=20</code></td>
+</tr>
+<tr>
+<td>One tool: Hunter</td>
+<td><code class="notranslate">GET /tools/hunter</code></td>
+</tr>
+<tr>
+<td>One tool: People Data Labs</td>
+<td><code class="notranslate">GET /tools/people-data-labs</code></td>
+</tr>
+<tr>
+<td>Comparisons that mention Hunter</td>
+<td><code class="notranslate">GET /tools?kind=comparison&amp;q=hunter&amp;limit=20</code></td>
+</tr>
+<tr>
+<td>Glossary: data enrichment</td>
+<td><code class="notranslate">GET /tools/data-enrichment</code></td>
+</tr>
+<tr>
+<td>Glossary: email verification</td>
+<td><code class="notranslate">GET /tools/email-verification</code></td>
+</tr>
+<tr>
+<td>List categories</td>
+<td><code class="notranslate">GET /categories</code></td>
+</tr>
+<tr>
+<td>OpenAPI spec</td>
+<td><code class="notranslate">GET /openapi.json</code></td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<h2 dir="auto">The 9 enrichment APIs in the directory</h2>
+<markdown-accessiblity-table><table role="table">
+<thead>
+<tr>
+<th>Tool</th>
+<th>Page</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>BetterContact</td>
+<td><a href="https://www.onegtmlab.dev/tool-directory/enrichment/bettercontact">API review</a></td>
+</tr>
+<tr>
+<td>BuiltWith</td>
+<td><a href="https://www.onegtmlab.dev/tool-directory/enrichment/builtwith">API review</a></td>
+</tr>
+<tr>
+<td>Clearbit</td>
+<td><a href="https://www.onegtmlab.dev/tool-directory/enrichment/clearbit-hubspot">API review</a></td>
+</tr>
+<tr>
+<td>Findymail</td>
+<td><a href="https://www.onegtmlab.dev/tool-directory/enrichment/findymail">API review</a></td>
+</tr>
+<tr>
+<td>Forager</td>
+<td><a href="https://www.onegtmlab.dev/tool-directory/enrichment/forager">API review</a></td>
+</tr>
+<tr>
+<td>FullEnrich</td>
+<td><a href="https://www.onegtmlab.dev/tool-directory/enrichment/fullenrich">API review</a></td>
+</tr>
+<tr>
+<td>Hunter</td>
+<td><a href="https://www.onegtmlab.dev/tool-directory/enrichment/hunter">API review</a></td>
+</tr>
+<tr>
+<td>LeadMagic</td>
+<td><a href="https://www.onegtmlab.dev/tool-directory/enrichment/leadmagic">API review</a></td>
+</tr>
+<tr>
+<td>People Data Labs</td>
+<td><a href="https://www.onegtmlab.dev/tool-directory/enrichment/people-data-labs">API review</a></td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<p dir="auto">The same list is in <code class="notranslate">data/tools.csv</code> (snapshot of 27 Nov 2026). Read what enrichment means in the glossary:<br>
+<a href="https://www.onegtmlab.dev/glossary/data-enrichment">data enrichment</a>, <a href="https://www.onegtmlab.dev/glossary/email-verification">email verification</a>.</p>
+<h2 dir="auto">Build and test</h2>
+<p dir="auto">All three formats are generated from <code class="notranslate">scripts/requests.js</code>, so they never drift apart:</p>
+<div class="highlight highlight-source-shell" dir="auto"><pre class="notranslate">npm run build        <span class="pl-c"><span class="pl-c">#</span> regenerate postman/, bruno/ and insomnia/</span>
+npm <span class="pl-c1">test</span>             <span class="pl-c"><span class="pl-c">#</span> structure checks, no network</span>
+npm run test:live    <span class="pl-c"><span class="pl-c">#</span> also calls every request and checks the response</span></pre></div>
+<h2 dir="auto">Licence</h2>
+<p dir="auto">MIT. Made by <a href="https://www.onegtmlab.dev">OneGTMLab</a>, GTM engineering for B2B teams.</p>
+</main>
+<footer><p>Source: <a href="https://github.com/jaizendra-netizen/gtm-enrichment-api-postman">github.com/jaizendra-netizen/gtm-enrichment-api-postman</a>. Maintained by <a href="https://www.onegtmlab.dev">OneGTMLab</a>.</p></footer>
+</body></html>
